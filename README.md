@@ -55,14 +55,14 @@ A full-stack, production-quality, civic administration and grievance management 
 ```bash
 python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ```
-Interactive API Documentation: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+
 
 ### Frontend Server:
 ```bash
 cd frontend
 npm run dev -- --host 127.0.0.1 --port 5173
 ```
-Access the Web Application: [http://127.0.0.1:5173](http://127.0.0.1:5173)
+
 
 ---
 
