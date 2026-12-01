@@ -1,0 +1,36 @@
+category,precision,recall,f1,support,correct
+Animal Husbandry,0.8983,0.9578,0.9271,166,159
+Certificates,0.7273,0.8,0.7619,10,8
+Community Infrastructure and Services,0.5,0.1923,0.2778,26,5
+Covid 19,0.0,0.0,0.0,2,0
+Crime and Safety,0.2,0.0357,0.0606,28,1
+Electricity & Power,0.0,0.0,0.0,2,0
+Electricity and Power Supply,0.8333,0.7955,0.814,44,35
+Fire Safety,0.0,0.0,0.0,2,0
+Garbage and Unsanitary Practices,0.8172,0.9277,0.869,747,693
+Lakes,0.7143,0.5,0.5882,10,5
+"Mobility - Roads, Footpaths and Infrastructure",0.8018,0.9082,0.8517,980,890
+"Mobility - Roads, Public transport",0.0,0.0,0.0,4,0
+Others,0.5714,0.0606,0.1096,66,4
+PWD,0.0,0.0,0.0,1,0
+Parks & Recreation,0.8,0.5,0.6154,24,12
+Playgrounds,0.0,0.0,0.0,1,0
+Pollution,0.7368,0.6512,0.6914,86,56
+Power supply,0.0,0.0,0.0,1,0
+Public Toilets,0.0,0.0,0.0,12,0
+Public Transport - BMTC,0.6667,0.2857,0.4,7,2
+Public Transport - KSRTC,0.0,0.0,0.0,1,0
+Public transport (BMTC and Metro),0.0,0.0,0.0,1,0
+Roads and Footpaths,0.3333,0.0455,0.08,22,1
+Safety and Crime,0.0,0.0,0.0,2,0
+Sanitation,0.0,0.0,0.0,7,0
+Sewerage Systems,0.5714,0.4746,0.5185,59,28
+Solid Waste Management,0.0,0.0,0.0,1,0
+Storm Water Drains,0.0,0.0,0.0,27,0
+Street lighting,0.5625,0.8014,0.661,146,117
+Streetlights,0.5556,0.1562,0.2439,128,20
+Traffic and Road Safety,0.7287,0.7611,0.7446,180,137
+Trees and Saplings,0.7143,0.75,0.7317,20,15
+Water Supply,0.0,0.0,0.0,4,0
+Water Supply and Services,0.7246,0.7937,0.7576,63,50
+Yellow Spot,0.6774,0.6522,0.6646,161,105

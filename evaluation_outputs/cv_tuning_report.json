@@ -1,0 +1,291 @@
+{
+  "n_splits": 3,
+  "train_rows": 12160,
+  "test_rows": 3041,
+  "data_audit": {
+    "train_normalized_duplicates": 0,
+    "cross_split_normalized_duplicates": 0,
+    "conflicting_duplicate_rows_removed": 265,
+    "agreeing_duplicate_rows_removed": 539,
+    "answer_revealing_fields_excluded": [
+      "category_id",
+      "sub_category_id",
+      "sub_category_title",
+      "civic_agency_id",
+      "civic_agency_title"
+    ]
+  },
+  "active_baseline_cv": {
+    "mean_val_macro_f1": 34.24,
+    "std_val_macro_f1": 0.35,
+    "mean_val_accuracy": 73.45
+  },
+  "weakest_categories_baseline_cv": [
+    {
+      "category": "Public Transport - KSRTC",
+      "support": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confused_with": [
+        {
+          "category": "Yellow Spot",
+          "count": 1
+        },
+        {
+          "category": "Crime and Safety",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "category": "Solid Waste Management",
+      "support": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confused_with": [
+        {
+          "category": "Garbage and Unsanitary Practices",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "category": "PWD",
+      "support": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confused_with": [
+        {
+          "category": "Mobility - Roads, Footpaths and Infrastructure",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "category": "Power supply",
+      "support": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confused_with": [
+        {
+          "category": "Electricity and Power Supply",
+          "count": 3
+        },
+        {
+          "category": "Water Supply and Services",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "category": "Electricity & Power",
+      "support": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confused_with": [
+        {
+          "category": "Electricity and Power Supply",
+          "count": 3
+        },
+        {
+          "category": "Trees and Saplings",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "category": "Public transport (BMTC and Metro)",
+      "support": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confused_with": [
+        {
+          "category": "Pollution",
+          "count": 1
+        },
+        {
+          "category": "Public Transport - BMTC",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "category": "Safety and Crime",
+      "support": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confused_with": [
+        {
+          "category": "Covid 19",
+          "count": 2
+        },
+        {
+          "category": "Garbage and Unsanitary Practices",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "category": "Mobility - Roads, Public transport",
+      "support": 14,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confused_with": [
+        {
+          "category": "Mobility - Roads, Footpaths and Infrastructure",
+          "count": 6
+        },
+        {
+          "category": "Yellow Spot",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "category": "Water Supply",
+      "support": 16,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confused_with": [
+        {
+          "category": "Water Supply and Services",
+          "count": 12
+        },
+        {
+          "category": "Mobility - Roads, Footpaths and Infrastructure",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "category": "Sanitation",
+      "support": 27,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confused_with": [
+        {
+          "category": "Sewerage Systems",
+          "count": 11
+        },
+        {
+          "category": "Mobility - Roads, Footpaths and Infrastructure",
+          "count": 7
+        }
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "name": "1a. Desc only | Word (1,2) min_df=2 sublinear=True | MNB(alpha=0.25, fit_prior=True)",
+      "mean_val_macro_f1": 16.8,
+      "std_val_macro_f1": 0.41,
+      "mean_val_accuracy": 66.4
+    },
+    {
+      "name": "1b. Title+Desc | Word (1,2) min_df=2 sublinear=True | MNB(alpha=0.25, fit_prior=True)",
+      "mean_val_macro_f1": 19.49,
+      "std_val_macro_f1": 0.01,
+      "mean_val_accuracy": 69.26
+    },
+    {
+      "name": "2a. Title+Desc | Word (1,1) | MNB(alpha=0.25, fit_prior=True)",
+      "mean_val_macro_f1": 19.58,
+      "std_val_macro_f1": 0.34,
+      "mean_val_accuracy": 69.09
+    },
+    {
+      "name": "2b. Title+Desc | Word (1,2)+Char_wb(3,5) | MNB(alpha=0.25, fit_prior=True)",
+      "mean_val_macro_f1": 17.99,
+      "std_val_macro_f1": 0.38,
+      "mean_val_accuracy": 68.43
+    },
+    {
+      "name": "3a. Title+Desc | Word (1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=0.25, fit_prior=True)",
+      "mean_val_macro_f1": 16.1,
+      "std_val_macro_f1": 0.22,
+      "mean_val_accuracy": 67.05
+    },
+    {
+      "name": "3b. Title+Desc | Word (1,2)+Char_wb(3,5) min_df=2 sublinear=False | MNB(alpha=0.25, fit_prior=True)",
+      "mean_val_macro_f1": 18.69,
+      "std_val_macro_f1": 0.13,
+      "mean_val_accuracy": 68.78
+    },
+    {
+      "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=1.0, fit_prior=True)",
+      "mean_val_macro_f1": 9.58,
+      "std_val_macro_f1": 0.18,
+      "mean_val_accuracy": 60.17
+    },
+    {
+      "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=1.0, fit_prior=False)",
+      "mean_val_macro_f1": 12.73,
+      "std_val_macro_f1": 0.22,
+      "mean_val_accuracy": 63.41
+    },
+    {
+      "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=0.5, fit_prior=True)",
+      "mean_val_macro_f1": 11.91,
+      "std_val_macro_f1": 0.4,
+      "mean_val_accuracy": 63.24
+    },
+    {
+      "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=0.5, fit_prior=False)",
+      "mean_val_macro_f1": 15.91,
+      "std_val_macro_f1": 0.63,
+      "mean_val_accuracy": 66.23
+    },
+    {
+      "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=0.1, fit_prior=True)",
+      "mean_val_macro_f1": 22.81,
+      "std_val_macro_f1": 0.23,
+      "mean_val_accuracy": 72.06
+    },
+    {
+      "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=0.1, fit_prior=False)",
+      "mean_val_macro_f1": 25.62,
+      "std_val_macro_f1": 0.76,
+      "mean_val_accuracy": 73.87
+    },
+    {
+      "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=0.05, fit_prior=True)",
+      "mean_val_macro_f1": 26.34,
+      "std_val_macro_f1": 0.98,
+      "mean_val_accuracy": 74.23
+    },
+    {
+      "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=0.05, fit_prior=False)",
+      "mean_val_macro_f1": 28.74,
+      "std_val_macro_f1": 0.56,
+      "mean_val_accuracy": 74.56
+    },
+    {
+      "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=0.01, fit_prior=True)",
+      "mean_val_macro_f1": 32.94,
+      "std_val_macro_f1": 1.05,
+      "mean_val_accuracy": 74.96
+    },
+    {
+      "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=0.01, fit_prior=False)",
+      "mean_val_macro_f1": 35.92,
+      "std_val_macro_f1": 1.78,
+      "mean_val_accuracy": 73.41
+    }
+  ],
+  "best_experiment": {
+    "name": "4. Title+Desc | Word(1,2)+Char_wb(3,5) min_df=1 sublinear=True | MNB(alpha=0.01, fit_prior=False)",
+    "mean_val_macro_f1": 35.92,
+    "std_val_macro_f1": 1.78,
+    "mean_val_accuracy": 73.41
+  }
+}

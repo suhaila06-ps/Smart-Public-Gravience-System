@@ -1,0 +1,241 @@
+{
+  "active_model_run_id": "run_20261129_143255",
+  "encoding_used": "cp1252",
+  "cross_split_duplicates": 0,
+  "baseline": {
+    "train": {
+      "total": 12160,
+      "correct": 9730,
+      "incorrect": 2430,
+      "accuracy_pct": 80.02,
+      "error_rate_pct": 19.98,
+      "macro_f1_pct": 28.76
+    },
+    "test": {
+      "total": 3040,
+      "correct": 2120,
+      "incorrect": 920,
+      "accuracy_pct": 69.74,
+      "error_rate_pct": 30.26,
+      "macro_f1_pct": 19.08
+    }
+  },
+  "candidate": {
+    "train": {
+      "total": 12160,
+      "correct": 10677,
+      "incorrect": 1483,
+      "accuracy_pct": 87.8,
+      "error_rate_pct": 12.2,
+      "macro_f1_pct": 74.07
+    },
+    "test": {
+      "total": 3040,
+      "correct": 2234,
+      "incorrect": 806,
+      "accuracy_pct": 73.49,
+      "error_rate_pct": 26.51,
+      "macro_f1_pct": 31.74
+    }
+  },
+  "additional_test_correct": 114,
+  "both_correct": 1932,
+  "only_candidate_correct": 302,
+  "only_baseline_correct": 188,
+  "both_incorrect": 618,
+  "improved_categories": [
+    {
+      "category": "Lakes",
+      "support": 10,
+      "baseline_f1_pct": 0.0,
+      "candidate_f1_pct": 70.0,
+      "f1_delta_pct": 70.0,
+      "baseline_recall_pct": 0.0,
+      "candidate_recall_pct": 70.0
+    },
+    {
+      "category": "Trees and Saplings",
+      "support": 20,
+      "baseline_f1_pct": 0.0,
+      "candidate_f1_pct": 68.0,
+      "f1_delta_pct": 68.0,
+      "baseline_recall_pct": 0.0,
+      "candidate_recall_pct": 85.0
+    },
+    {
+      "category": "Parks & Recreation",
+      "support": 24,
+      "baseline_f1_pct": 0.0,
+      "candidate_f1_pct": 56.41,
+      "f1_delta_pct": 56.41,
+      "baseline_recall_pct": 0.0,
+      "candidate_recall_pct": 45.83
+    },
+    {
+      "category": "Public Transport - BMTC",
+      "support": 7,
+      "baseline_f1_pct": 0.0,
+      "candidate_f1_pct": 50.0,
+      "f1_delta_pct": 50.0,
+      "baseline_recall_pct": 0.0,
+      "candidate_recall_pct": 42.86
+    },
+    {
+      "category": "Sewerage Systems",
+      "support": 59,
+      "baseline_f1_pct": 6.56,
+      "candidate_f1_pct": 51.22,
+      "f1_delta_pct": 44.66,
+      "baseline_recall_pct": 3.39,
+      "candidate_recall_pct": 71.19
+    },
+    {
+      "category": "Certificates",
+      "support": 10,
+      "baseline_f1_pct": 46.15,
+      "candidate_f1_pct": 69.57,
+      "f1_delta_pct": 23.41,
+      "baseline_recall_pct": 30.0,
+      "candidate_recall_pct": 80.0
+    },
+    {
+      "category": "Community Infrastructure and Services",
+      "support": 26,
+      "baseline_f1_pct": 0.0,
+      "candidate_f1_pct": 23.26,
+      "f1_delta_pct": 23.26,
+      "baseline_recall_pct": 0.0,
+      "candidate_recall_pct": 19.23
+    },
+    {
+      "category": "Electricity and Power Supply",
+      "support": 44,
+      "baseline_f1_pct": 50.79,
+      "candidate_f1_pct": 71.58,
+      "f1_delta_pct": 20.79,
+      "baseline_recall_pct": 36.36,
+      "candidate_recall_pct": 77.27
+    },
+    {
+      "category": "Roads and Footpaths",
+      "support": 22,
+      "baseline_f1_pct": 0.0,
+      "candidate_f1_pct": 19.35,
+      "f1_delta_pct": 19.35,
+      "baseline_recall_pct": 0.0,
+      "candidate_recall_pct": 13.64
+    },
+    {
+      "category": "Storm Water Drains",
+      "support": 27,
+      "baseline_f1_pct": 0.0,
+      "candidate_f1_pct": 13.64,
+      "f1_delta_pct": 13.64,
+      "baseline_recall_pct": 0.0,
+      "candidate_recall_pct": 11.11
+    },
+    {
+      "category": "Others",
+      "support": 66,
+      "baseline_f1_pct": 0.0,
+      "candidate_f1_pct": 12.99,
+      "f1_delta_pct": 12.99,
+      "baseline_recall_pct": 0.0,
+      "candidate_recall_pct": 7.58
+    },
+    {
+      "category": "Traffic and Road Safety",
+      "support": 180,
+      "baseline_f1_pct": 63.05,
+      "candidate_f1_pct": 74.16,
+      "f1_delta_pct": 11.11,
+      "baseline_recall_pct": 51.67,
+      "candidate_recall_pct": 73.33
+    },
+    {
+      "category": "Pollution",
+      "support": 86,
+      "baseline_f1_pct": 52.89,
+      "candidate_f1_pct": 63.41,
+      "f1_delta_pct": 10.52,
+      "baseline_recall_pct": 37.21,
+      "candidate_recall_pct": 60.47
+    },
+    {
+      "category": "Crime and Safety",
+      "support": 28,
+      "baseline_f1_pct": 0.0,
+      "candidate_f1_pct": 10.0,
+      "f1_delta_pct": 10.0,
+      "baseline_recall_pct": 0.0,
+      "candidate_recall_pct": 7.14
+    },
+    {
+      "category": "Garbage and Unsanitary Practices",
+      "support": 747,
+      "baseline_f1_pct": 80.12,
+      "candidate_f1_pct": 87.55,
+      "f1_delta_pct": 7.43,
+      "baseline_recall_pct": 92.24,
+      "candidate_recall_pct": 89.42
+    },
+    {
+      "category": "Mobility - Roads, Footpaths and Infrastructure",
+      "support": 979,
+      "baseline_f1_pct": 77.37,
+      "candidate_f1_pct": 84.03,
+      "f1_delta_pct": 6.66,
+      "baseline_recall_pct": 94.79,
+      "candidate_recall_pct": 81.41
+    },
+    {
+      "category": "Water Supply and Services",
+      "support": 63,
+      "baseline_f1_pct": 60.22,
+      "candidate_f1_pct": 65.36,
+      "f1_delta_pct": 5.14,
+      "baseline_recall_pct": 44.44,
+      "candidate_recall_pct": 79.37
+    },
+    {
+      "category": "Street lighting",
+      "support": 146,
+      "baseline_f1_pct": 65.26,
+      "candidate_f1_pct": 65.62,
+      "f1_delta_pct": 0.37,
+      "baseline_recall_pct": 73.97,
+      "candidate_recall_pct": 86.3
+    }
+  ],
+  "worsened_categories": [
+    {
+      "category": "Streetlights",
+      "support": 128,
+      "baseline_f1_pct": 25.0,
+      "candidate_f1_pct": 15.82,
+      "f1_delta_pct": -9.18,
+      "baseline_recall_pct": 15.62,
+      "candidate_recall_pct": 10.94
+    },
+    {
+      "category": "Animal Husbandry",
+      "support": 166,
+      "baseline_f1_pct": 88.25,
+      "candidate_f1_pct": 87.29,
+      "f1_delta_pct": -0.96,
+      "baseline_recall_pct": 83.73,
+      "candidate_recall_pct": 95.18
+    },
+    {
+      "category": "Yellow Spot",
+      "support": 161,
+      "baseline_f1_pct": 52.1,
+      "candidate_f1_pct": 51.6,
+      "f1_delta_pct": -0.51,
+      "baseline_recall_pct": 38.51,
+      "candidate_recall_pct": 60.25
+    }
+  ],
+  "unchanged_categories_count": 14,
+  "predictions_csv": "C:\\Users\\Admin\\OneDrive\\Desktop\\SmartPublic Gravience System\\evaluation_outputs\\controlled_experiment_predictions.csv"
+}

@@ -1,0 +1,36 @@
+recorded \ predicted,Animal Husbandry,Certificates,Community Infrastructure and Services,Covid 19,Crime and Safety,Electricity & Power,Electricity and Power Supply,Fire Safety,Garbage and Unsanitary Practices,Lakes,"Mobility - Roads, Footpaths and Infrastructure","Mobility - Roads, Public transport",Others,PWD,Parks & Recreation,Playgrounds,Pollution,Power supply,Public Toilets,Public Transport - BMTC,Public Transport - KSRTC,Public transport (BMTC and Metro),Roads and Footpaths,Safety and Crime,Sanitation,Sewerage Systems,Solid Waste Management,Storm Water Drains,Street lighting,Streetlights,Traffic and Road Safety,Trees and Saplings,Water Supply,Water Supply and Services,Yellow Spot
+Animal Husbandry,159,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+Certificates,0,8,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Community Infrastructure and Services,1,1,5,0,0,0,0,0,6,0,6,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1
+Covid 19,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Crime and Safety,1,0,0,0,1,0,0,0,9,0,6,0,0,0,1,0,3,0,0,0,0,0,0,0,0,0,0,0,1,1,4,0,0,0,1
+Electricity & Power,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Electricity and Power Supply,0,0,0,0,0,0,35,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,1,0,1,0,0,0
+Fire Safety,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Garbage and Unsanitary Practices,3,1,0,0,1,0,0,0,693,0,25,0,0,0,0,0,3,0,0,0,0,0,0,0,0,6,0,0,2,0,1,2,0,2,8
+Lakes,0,0,0,0,0,0,0,0,2,5,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Mobility - Roads, Footpaths and Infrastructure",1,1,0,0,0,0,2,0,33,0,890,0,1,0,0,0,3,0,1,0,0,0,0,0,0,8,0,0,3,1,18,0,0,4,14
+"Mobility - Roads, Public transport",0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Others,3,0,2,0,0,0,1,0,7,0,24,0,4,0,1,0,2,0,0,0,0,0,0,0,0,0,0,0,1,0,14,2,0,3,2
+PWD,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Parks & Recreation,1,0,0,0,1,0,0,0,4,1,2,0,0,0,12,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+Playgrounds,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Pollution,4,0,0,0,0,0,0,0,16,1,7,0,0,0,0,0,56,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0
+Power supply,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Public Toilets,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11
+Public Transport - BMTC,0,0,0,0,0,0,0,0,1,0,3,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Public Transport - KSRTC,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Public transport (BMTC and Metro),0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Roads and Footpaths,0,0,0,0,0,0,0,0,3,0,10,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,0,0,6
+Safety and Crime,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Sanitation,0,0,0,0,0,0,0,0,1,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0
+Sewerage Systems,0,0,0,0,0,0,0,0,7,0,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,0,0,0,0,0,0,0,1,0
+Solid Waste Management,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Storm Water Drains,0,0,0,0,0,0,0,0,8,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0
+Street lighting,1,0,0,0,0,0,1,0,5,0,6,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,117,11,0,0,0,0,3
+Streetlights,1,0,0,0,1,0,1,0,5,0,19,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,75,20,1,1,0,1,2
+Traffic and Road Safety,1,0,1,0,0,0,0,0,6,0,28,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,2,1,137,0,0,0,2
+Trees and Saplings,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,15,0,0,0
+Water Supply,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0
+Water Supply and Services,0,0,0,0,0,0,0,0,2,0,9,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,50,0
+Yellow Spot,0,0,1,0,0,0,0,0,32,0,18,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,2,0,0,0,105

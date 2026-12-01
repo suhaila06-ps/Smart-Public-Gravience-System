@@ -1,0 +1,53 @@
+{
+  "active_model_run_id": "run_20261129_214413",
+  "encoding_used": "cp1252",
+  "description_only": {
+    "train": {
+      "total": 10640,
+      "correct": 8484,
+      "incorrect": 2156,
+      "accuracy_pct": 79.74,
+      "error_rate_pct": 20.26,
+      "macro_f1_pct": 28.21
+    },
+    "test": {
+      "total": 4560,
+      "correct": 3150,
+      "incorrect": 1410,
+      "accuracy_pct": 69.08,
+      "error_rate_pct": 30.92,
+      "macro_f1_pct": 18.66
+    }
+  },
+  "title_plus_description": {
+    "train": {
+      "total": 10640,
+      "correct": 8734,
+      "incorrect": 1906,
+      "accuracy_pct": 82.09,
+      "error_rate_pct": 17.91,
+      "macro_f1_pct": 31.16
+    },
+    "test": {
+      "total": 4560,
+      "correct": 3288,
+      "incorrect": 1272,
+      "accuracy_pct": 72.11,
+      "error_rate_pct": 27.89,
+      "macro_f1_pct": 21.43
+    }
+  },
+  "title_plus_description_without_title": {
+    "test": {
+      "total": 4560,
+      "correct": 3171,
+      "incorrect": 1389,
+      "accuracy_pct": 69.54,
+      "error_rate_pct": 30.46,
+      "macro_f1_pct": 19.31
+    }
+  },
+  "additional_test_correct_with_title": 138,
+  "test_diff_without_title_vs_desc_only": 21,
+  "predictions_csv": "C:\\Users\\Admin\\OneDrive\\Desktop\\SmartPublic Gravience System\\evaluation_outputs\\title_desc_experiment_predictions.csv"
+}

@@ -38,6 +38,6 @@ desktop.ini
 *.sqlite3
 *.db
 
-# Generated ML model files (review before committing)
-# models/*.pkl
-# models/*.joblib
+# Generated ML model binaries (regenerate with: python run_real_evaluation.py)
+ml_models/
+datasets/5f99b09a-64b5-45f0-ab18-4cf0a0cabf6d.csv
